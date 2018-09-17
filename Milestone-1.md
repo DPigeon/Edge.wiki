@@ -1,3 +1,10 @@
+# Constraints:
+1. Parents should not be able to view any private information of a student who is not in their list ***
+2. Parents and Teachers should not be able to delete or update any message posted by Admin 
+3. Parents should not be allowed to send message to teachers who is not a teacher of their children***
+4. Teachers should not be allowed to send message to parents of a child who is not in their class
+
+
 # User stories
 ## Parents:
 ![Table 1 For Parents](https://i.imgur.com/7AFCX3F.png)
