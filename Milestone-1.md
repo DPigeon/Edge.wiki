@@ -5,7 +5,7 @@
 4. Teachers should not be allowed to send a message to the parents of a child who is not in their class
 
 
-* User stories
+* [User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/userstories)
 ## Parents:
 ![Table 1 For Parents](https://i.imgur.com/7AFCX3F.png)
 
