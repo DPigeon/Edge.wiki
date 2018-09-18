@@ -46,10 +46,10 @@ _______________________________________
 <table >
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
-<tr><th>A-01</th><th>As an admin, I want to log into the system</th><th>High</th></tr>
-<tr><th>A-02</th><th>As an admin, I want to change the password of any account</th><th>High</th></tr>
-<tr><th>A-03</th><th>As an admin, I want to create accounts (for any parents, teacher or admin)</th><th>High</th></tr>
-<tr><th>A-04</th><th>As an admin, I want to be able to retrieve my password</th><th>Medium</th></tr>
+<tr><td>A-01</td><td>As an admin, I want to log into the system</td><td>High</td></tr>
+<tr><td>A-02</td><td>As an admin, I want to change the password of any account</td><td>High</td></tr>
+<tr><td>A-03</td><td>As an admin, I want to create accounts (for any parents, teacher or admin)</td><td>High</td></tr>
+<tr><td>A-04</td><td>As an admin, I want to be able to retrieve my password</td><td>Medium</td></tr>
 </table>
 <!-- end of Admin Table-->
 
