@@ -1,20 +1,10 @@
 * [User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/userstories)
 ## Parents:
-<html>
-<head>
-<table >
-<tr>
-<th>
-ID
-</th>
-<th>
-User Stories
-</th>
-<th>
-Prioritity
-</th>
-</tr>
+<html><head>
 <!-- start of Parent Table-->
+<table >
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
+
 
 <tr><td>P-01</td> <td>As a parent, I want to log into the system</td> <td> High</td></tr>
 <tr><td>P-02</td> <td>As a parent, I want to be able to change my password</td> <td> High</td></tr>
@@ -31,19 +21,10 @@ Prioritity
 <!-- end of Parent Table-->
 _______________________________________
 ## Teachers:
-<table >
-<tr>
-<th>
-ID
-</th>
-<th>
-User Stories
-</th>
-<th>
-Prioritity
-</th>
-</tr>
 <!-- start of Teachers Table-->
+<table >
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
+
 <tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td></tr>
 
 <tr><td>T-01</td> <td>As a teacher, I want to log into the system</td> <td>High</td></tr>
@@ -58,15 +39,22 @@ Prioritity
 <tr><td>T-11</td> <td>As a teacher, I want to send a private message to a parent of a child of my class</td> <td>Medium</td></tr>
 <tr><td>T-12</td> <td>As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td></tr>
 </table>
-<!-- end of Parent Table-->
-</body>
-</html>
-### *Receive a notification or email onset conditions (For example, if a grade below X is uploaded to my child’s profile)
-
-
-![Table 2 For Teachers](https://i.imgur.com/ix1ThG9.png)
+<!-- end of Teacher Table-->
 
 ## Admin:
-![Table 3 For Admin](https://i.imgur.com/PO1hPNt.png)
+<!-- start of Admin Table-->
+<table >
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
+
+<tr><th>A-01</th><th>As an admin, I want to log into the system</th><th>High</th></tr>
+<tr><th>A-02</th><th>As an admin, I want to change the password of any account</th><th>High</th></tr>
+<tr><th>A-03</th><th>As an admin, I want to create accounts (for any parents, teacher or admin)</th><th>High</th></tr>
+<tr><th>A-04</th><th>As an admin, I want to be able to retrieve my password</th><th>Medium</th></tr>
+</table>
+<!-- end of Admin Table-->
+
+
+</body>
+</html>
 
 
