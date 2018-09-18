@@ -2,7 +2,7 @@
 ## Parents:
 <html><head>
 <!-- start of Parent Table-->
-<table border="1" >
+<table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
 
@@ -22,7 +22,7 @@
 
 ## Teachers:
 <!-- start of Teachers Table-->
-<table border="1">
+<table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
 <tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td></tr>
@@ -43,7 +43,7 @@
 
 ## Admin:
 <!-- start of Admin Table-->
-<table border="1">
+<table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
 <tr><td>A-01</td><td>As an admin, I want to log into the system</td><td>High</td></tr>
