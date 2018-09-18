@@ -10,8 +10,8 @@ Agenda:
 
 Action Item:
 
-1. Making github accounts, whatsapp group.(all members)
-2. Adding project in github and adding all members to that project. (David)
-3. Research about already existing parent teacher online communication tools.(Anas,
+1. Making GitHub accounts, What's App group. (All members)
+2. Adding project in GitHub and adding all members to that project. (David)
+3. Research about already existing parent teacher online communication tools. (Anas,
 Maria)
 4. Deciding language and framework to be used for front end and back end.(Ayadi, David, Ruslan)
