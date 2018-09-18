@@ -1,6 +1,8 @@
 * [User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/userstories)
 ## Parents:
-<table>
+<html>
+<head>
+<table >
 <tr>
 <th>
 ID
@@ -13,6 +15,7 @@ Prioritity
 </th>
 </tr>
 <!-- start of Parent Table-->
+
 <tr><td>P-01</td> <td>As a parent, I want to log into the system</td> <td> High</td></tr>
 <tr><td>P-02</td> <td>As a parent, I want to be able to change my password</td> <td> High</td></tr>
 <tr><td>P-03</td> <td>As a parent, I want to be able to retrieve my password</td> <td> 	Medium</td></tr>
@@ -22,13 +25,45 @@ Prioritity
 <tr><td>P-07</td> <td>As a parent, I want to view any public message posted by either a teacher of a class my children are taking or an admin</td> <td> High</td></tr>
 <tr><td>P-08</td> <td>As a parent, I want to be able to contact an admin</td> <td> Medium</td></tr>
 <tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td></tr>
-<tr><td>P-10</td> <td>	As a parent, I want to set alert messages for a desired(for example a F grade obtained by my child) condition</td> <td> Low</td></tr>
+<tr><td>P-10</td> <td>	As a parent, I want to set alert messages to receive a notification or email on set conditions (For example, if a grade below X is uploaded to my child’s profile)</td> <td> Low</td></tr> 
+</table>
+
+<!-- end of Parent Table-->
+_______________________________________
+## Teachers:
+<table >
+<tr>
+<th>
+ID
+</th>
+<th>
+User Stories
+</th>
+<th>
+Prioritity
+</th>
+</tr>
+<!-- start of Teachers Table-->
+<tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td></tr>
+
+<tr><td>T-01</td> <td>As a teacher, I want to log into the system</td> <td>High</td></tr>
+<tr><td>T-02</td> <td>As a teacher, I want to be able to change my password</td> <td>High</td></tr>
+<tr><td>T-03</td> <td>As a teacher, I want to be able to retrieve my password</td> <td>Medium</td></tr>
+<tr><td>T-04</td> <td>As a teacher, I want to create a class</td> <td>High</td></tr>
+<tr><td>T-05</td> <td>As a teacher, I want to add a child in my class</td> <td>High</td></tr>
+<tr><td>T-06</td> <td>As a teacher, I want to remove a child from my class</td> <td>High</td></tr>
+<tr><td>T-07</td> <td>As a teacher, I want to delete a child from my class</td> <td>High</td></tr>
+<tr><td>T-08</td> <td>As a teacher, I want to update a child’s profile</td> <td>High</td></tr>
+<tr><td>T-10</td> <td>As a teacher, I want to be able to contact an admin</td> <td>Medium</td></tr>
+<tr><td>T-11</td> <td>As a teacher, I want to send a private message to a parent of a child of my class</td> <td>Medium</td></tr>
+<tr><td>T-12</td> <td>As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td></tr>
 </table>
 <!-- end of Parent Table-->
-
+</body>
+</html>
 ### *Receive a notification or email onset conditions (For example, if a grade below X is uploaded to my child’s profile)
 
-## Teachers:
+
 ![Table 2 For Teachers](https://i.imgur.com/ix1ThG9.png)
 
 ## Admin:
