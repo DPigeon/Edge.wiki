@@ -1,4 +1,4 @@
-* [Constraints:](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/constraints)
+* Constraints:
 1. Parents should not be able to view any private information of a student who is not in their list ***
 2. Parents and Teachers should not be able to delete or update any message posted by Admin 
 3. Parents should not be allowed to send a message to teachers who is not a teacher of their children***
