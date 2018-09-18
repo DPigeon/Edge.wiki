@@ -1,5 +1,7 @@
 **Location: H 531
+
 Date: 07/09/2018
+
 Time: 3:35 pm - 3:50 pm
 Attendees: All group members
 Agenda:
