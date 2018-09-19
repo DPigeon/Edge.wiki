@@ -1,4 +1,4 @@
-# Location: Infront of H 433
+# Location: In front of H 433
 ## Date: 12/09/2018
 ### Time: 11:30 pm - 11:44 pm
 ### Attendees: All group members
