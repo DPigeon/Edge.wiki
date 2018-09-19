@@ -30,11 +30,11 @@
 <tr><td>T-04</td> <td>As a teacher, I want to create a class</td> <td>High</td></tr>
 <tr><td>T-05</td> <td>As a teacher, I want to add a child in my class</td> <td>High</td></tr>
 <tr><td>T-06</td> <td>As a teacher, I want to remove a child from my class</td> <td>High</td></tr>
-<tr><td>T-07</td> <td>As a teacher, I want to delete a child from my class</td> <td>High</td></tr>
-<tr><td>T-08</td> <td>As a teacher, I want to update a child’s profile</td> <td>High</td></tr>
-<tr><td>T-10</td> <td>As a teacher, I want to be able to contact an admin</td> <td>Medium</td></tr>
-<tr><td>T-11</td> <td>As a teacher, I want to send a private message to a parent of a child of my class</td> <td>Medium</td></tr>
-<tr><td>T-12</td> <td>As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td></tr>
+
+<tr><td>T-07</td> <td>As a teacher, I want to update a child’s profile</td> <td>High</td></tr>
+<tr><td>T-08</td> <td>As a teacher, I want to be able to contact an admin</td> <td>Medium</td></tr>
+<tr><td>T-09</td> <td>As a teacher, I want to send a private message to a parent of a child of my class</td> <td>Medium</td></tr>
+<tr><td>T-10</td> <td>As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td></tr>
 </table>
 <!-- end of Teacher Table-->
 
