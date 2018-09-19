@@ -24,9 +24,6 @@
 <!-- start of Teachers Table-->
 <table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
-
-<tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td></tr>
-
 <tr><td>T-01</td> <td>As a teacher, I want to log into the system</td> <td>High</td></tr>
 <tr><td>T-02</td> <td>As a teacher, I want to be able to change my password</td> <td>High</td></tr>
 <tr><td>T-03</td> <td>As a teacher, I want to be able to retrieve my password</td> <td>Medium</td></tr>
