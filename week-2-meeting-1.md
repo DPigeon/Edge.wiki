@@ -11,7 +11,7 @@ Agenda:
 Action Item:
 1. Protecting the master branch so that everyone can not push (Ribel, David)
 2. Making Milestones, Sprints, meetings in GitHub (All the members)
-3. Writing user stories (All the team members)
+3. Writing user stories (All the members)
 2. Learning JavaScript, HTML, CSS (Anas, Ruslan, Maria)
 3. Learning Golang (Ayadi, David, Ribel)
 
