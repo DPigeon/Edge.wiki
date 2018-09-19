@@ -17,4 +17,4 @@ Maria, Ayadi)
 4. Deciding language and framework be used for the front end and back end. (Ayadi, David, Ruslan, Anas)
 
 Others:
--Next meeting on Monday
+1. Next meeting on Monday
