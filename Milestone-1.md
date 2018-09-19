@@ -66,8 +66,8 @@
 
 * [Technical Decisions](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/technicaldecisions)
 <ol>
-  <li>Front End</li>
-  <li>Back End</li>
-  <li>Database</li>
+  <li>Front End : Javascript with Jquery, HTML, CSS</li>
+  <li>Back End : Golang</li>
+  <li>Database : mysql or postgresql</li>
 </ol>
 
