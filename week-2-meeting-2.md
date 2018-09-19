@@ -1,4 +1,4 @@
-# Location: In front of H 433
+# Location: Library 3rd floor
 ## Date: 17/09/2018
 ### Time: 1:00 pm - 1:30 pm
 ### Attendees: All group members
