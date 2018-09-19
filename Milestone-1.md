@@ -64,4 +64,10 @@
 </body>
 </html>
 
+## Technical Decisions:
+<ul>
+  <li>Front End</li>
+  <li>Back End</li>
+  <li>Database</li>
+</ul>
 
