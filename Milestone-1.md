@@ -50,6 +50,16 @@
 <tr><td>A-02</td><td>As an admin, I want to change the password of any account</td><td>High</td></tr>
 <tr><td>A-03</td><td>As an admin, I want to create accounts (for any parents, teacher or admin)</td><td>High</td></tr>
 <tr><td>A-04</td><td>As an admin, I want to be able to retrieve my password</td><td>Medium</td></tr>
+
+<tr><td>A-05</td><td>As an admin, I want to post public message visible by all parents</td><td>High</td></tr>
+<tr><td>A-06</td><td>As an admin, I want to send private messages to a specific parent or teacher</td><td>Medium</td></tr>
+<tr><td>A-07</td><td>As an admin, I want to add a child in any class</td><td>High</td></tr>
+<tr><td>A-08</td><td>As an admin, I want to remove a child from any class</td><td>High</td></tr>
+<tr><td>A-09</td><td>As an admin, I want to add a teacher in any class</td><td>High </td></tr>
+<tr><td>A-10</td><td>As an admin, I want to remove a teacher from any class</td><td>High</td></tr>
+
+
+
 </table>
 <!-- end of Admin Table-->
 
