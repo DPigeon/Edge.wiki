@@ -17,4 +17,4 @@ Action Item:
 
 Others:
 1. Next meeting on Wednesday after class
-2. We will use mysql or postgresql as database
+2. We will use MySQL or PostgreSQL as database
