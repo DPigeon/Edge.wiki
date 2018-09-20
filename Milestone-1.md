@@ -65,7 +65,7 @@
 </body>
 </html>
 
-* [Technical Decisions](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/#technicaldecisions)
+* <a id ="technicaldecisions">Technical Decisions</a>
 <ol>
   <li>Front End : Javascript with Jquery, HTML, CSS</li>
   <li>Back End : Golang</li>
