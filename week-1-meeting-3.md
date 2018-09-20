@@ -14,4 +14,4 @@ Action Item:
 
 Others:
 1. Next meeting on Friday after TA session
-2. For both the safety and usefulness for our studies later we decided to use Javascript instead of AngulatJS
+2. For both the safety and usefulness for our studies later we decided to use JavaScript instead of AngularJS
