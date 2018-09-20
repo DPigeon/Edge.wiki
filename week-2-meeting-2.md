@@ -11,8 +11,8 @@ Agenda:
 
 Action Item:
 1. Transferring meeting details from paper to wiki pages (All the group members)
-2. Writing, modifying and finalizing user stories in the wiki ((All the group members))
-3. Writing final technical decisions in the wiki ((All the group members))
+2. Writing, modifying and finalising user stories in the wiki (All the group members)
+3. Writing final technical decisions in the wiki (All the group members)
 
 
 Others:
