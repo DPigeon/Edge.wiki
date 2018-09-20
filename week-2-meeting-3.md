@@ -12,5 +12,5 @@ Action Item:
 
 Others:
 1. Next meeting on Friday after TA session
-2. We need to choose one product owner and one scrum master for the team
-3. We need to break down user stories in multiple small tasks.
+2. We need to choose one Product Owner and one Scrum Master for the team
+3. We need to break down user stories in multiple small tasks
