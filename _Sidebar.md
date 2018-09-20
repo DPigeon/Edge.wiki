@@ -11,8 +11,8 @@
 
 # Milestones
 ## [Milestone: 1](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1)
-* [User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/userstories)
-* [Technical decisions](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/technicaldecisions)
+* [User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/#userstories)
+* [Technical decisions](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/#technicaldecisions)
 
 ##  [Milestone: 2](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-2)
 ##  [Milestone: 3](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-3)
