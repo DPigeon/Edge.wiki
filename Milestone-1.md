@@ -1,4 +1,4 @@
-* [User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/userstories)
+* [User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/#userstories)
 ## Parents:
 <html><head>
 <!-- start of Parent Table-->
@@ -64,10 +64,10 @@
 </body>
 </html>
 
-* [Technical Decisions](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/technicaldecisions)
+* [Technical Decisions](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/#technicaldecisions)
 <ol>
   <li>Front End : Javascript with Jquery, HTML, CSS</li>
   <li>Back End : Golang</li>
-  <li>Database : mysql or postgresql</li>
+  <li>Database : MySQL or PostgreSQL</li>
 </ol>
 
