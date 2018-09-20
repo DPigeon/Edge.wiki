@@ -3,17 +3,17 @@
 ### Time: 3:35 pm - 4:00 pm
 ### Attendees: All group members
 Agenda:
-1. Adding a new Member to the group.
+1. Adding a new Member to the group (Ribal).
 2. Discussion on team management, meeting schedule.
 3. Discussion about some features of the requirements.
-4. Discussion about using GitHub
+4. Discussion about using GitHub.
 
 Action Item:
-1. Protecting the master branch so that everyone can not push (Ribel, David)
+1. Protecting the master branch so that everyone can not push (Ribal, David)
 2. Making Milestones, Sprints, meetings in GitHub (All the members)
 3. Writing user stories (All the members)
 2. Learning JavaScript, HTML, CSS (Anas, Ruslan, Maria)
-3. Learning Golang (Ayadi, David, Ribel)
+3. Learning Golang (Ayadi, David, Ribal)
 
 
 Others:
