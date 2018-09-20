@@ -1,4 +1,5 @@
-* [User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Milestone-1/#userstories)
+* <a id="userstories">User Stories</a>
+
 ## Parents:
 <html><head>
 <!-- start of Parent Table-->
