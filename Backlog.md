@@ -6,7 +6,7 @@
 <table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
-
+<tr><td>P-00</td> <td>As a parent, I want to sign up into the system</td> <td> High</td></tr>
 <tr><td>P-01</td> <td>As a parent, I want to log into the system</td> <td> High</td></tr>
 <tr><td>P-02</td> <td>As a parent, I want to be able to change my password</td> <td> High</td></tr>
 <tr><td>P-03</td> <td>As a parent, I want to be able to retrieve my password</td> <td> 	Medium</td></tr>
@@ -25,6 +25,7 @@
 <!-- start of Teachers Table-->
 <table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
+<tr><td>T-00</td> <td>As a teacher, I want sign up to the system</td> <td>High</td></tr>
 <tr><td>T-01</td> <td>As a teacher, I want to log into the system</td> <td>High</td></tr>
 <tr><td>T-02</td> <td>As a teacher, I want to be able to change my password</td> <td>High</td></tr>
 <tr><td>T-03</td> <td>As a teacher, I want to be able to retrieve my password</td> <td>Medium</td></tr>
@@ -69,6 +70,6 @@
 <ol>
   <li>Front End : Javascript with Jquery, HTML, CSS</li>
   <li>Back End : Golang</li>
-  <li>Database : MySQL or PostgreSQL</li>
+  <li>Database : MySQL </li>
 </ol>
 
