@@ -18,6 +18,7 @@
 * [Technical decisions](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/#technicaldecisions)
 
 ##  [Milestone: 2](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-2)
+* [sprint 2 user stories](https://github.com/DPigeon/SOEN341-Project/wiki/sprint-2-user-stories)
 ##  [Milestone: 3](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-3)
 ##  [Milestone: 4](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-4)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
