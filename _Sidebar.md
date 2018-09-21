@@ -9,6 +9,9 @@
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-2-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-2-meeting-3)
 
+# Backlog
+## [Backlog](https://github.com/DPigeon/SOEN341-Project/wiki/Backlog)
+
 # Milestones
 ## [Milestone: 1](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1)
 * [User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/#userstories)
