@@ -1,0 +1,74 @@
+* <a id="userstories">User Stories</a>
+
+## Parents:
+<html><head>
+<!-- start of Parent Table-->
+<table>
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
+
+
+<tr><td>P-01</td> <td>As a parent, I want to log into the system</td> <td> High</td></tr>
+<tr><td>P-02</td> <td>As a parent, I want to be able to change my password</td> <td> High</td></tr>
+<tr><td>P-03</td> <td>As a parent, I want to be able to retrieve my password</td> <td> 	Medium</td></tr>
+<tr><td>P-04</td> <td>As a parent, I want to view the profile of my children</td> <td> 	High</td></tr>
+<tr><td>P-05</td> <td>As a parent, I want to view the academic grades of my children</td> <td> 	Medium</td></tr>
+<tr><td>P-06</td> <td>As a parent, I want to send private messages to teachers of classes my children are taking</td> <td> Medium</td></tr>
+<tr><td>P-07</td> <td>As a parent, I want to view any public message posted by either a teacher of a class my children are taking or an admin</td> <td> High</td></tr>
+<tr><td>P-08</td> <td>As a parent, I want to be able to contact an admin</td> <td> Medium</td></tr>
+<tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td></tr>
+<tr><td>P-10</td> <td>	As a parent, I want to set alert messages to receive a notification or email on set conditions (For example, if a grade below X is uploaded to my child’s profile)</td> <td> Low</td></tr> 
+</table>
+
+<!-- end of Parent Table-->
+
+## Teachers:
+<!-- start of Teachers Table-->
+<table>
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
+<tr><td>T-01</td> <td>As a teacher, I want to log into the system</td> <td>High</td></tr>
+<tr><td>T-02</td> <td>As a teacher, I want to be able to change my password</td> <td>High</td></tr>
+<tr><td>T-03</td> <td>As a teacher, I want to be able to retrieve my password</td> <td>Medium</td></tr>
+<tr><td>T-04</td> <td>As a teacher, I want to create a class</td> <td>High</td></tr>
+<tr><td>T-05</td> <td>As a teacher, I want to add a child in my class</td> <td>High</td></tr>
+<tr><td>T-06</td> <td>As a teacher, I want to remove a child from my class</td> <td>High</td></tr>
+
+<tr><td>T-07</td> <td>As a teacher, I want to update a child’s profile</td> <td>High</td></tr>
+<tr><td>T-08</td> <td>As a teacher, I want to be able to contact an admin</td> <td>Medium</td></tr>
+<tr><td>T-09</td> <td>As a teacher, I want to send a private message to a parent of a child of my class</td> <td>Medium</td></tr>
+<tr><td>T-10</td> <td>As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td></tr>
+</table>
+<!-- end of Teacher Table-->
+
+## Admin:
+<!-- start of Admin Table-->
+<table>
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
+
+<tr><td>A-01</td><td>As an admin, I want to log into the system</td><td>High</td></tr>
+<tr><td>A-02</td><td>As an admin, I want to change the password of any account</td><td>High</td></tr>
+<tr><td>A-03</td><td>As an admin, I want to create accounts (for any parents, teacher or admin)</td><td>High</td></tr>
+<tr><td>A-04</td><td>As an admin, I want to be able to retrieve my password</td><td>Medium</td></tr>
+
+<tr><td>A-05</td><td>As an admin, I want to post public message visible by all parents</td><td>High</td></tr>
+<tr><td>A-06</td><td>As an admin, I want to send private messages to a specific parent or teacher</td><td>Medium</td></tr>
+<tr><td>A-07</td><td>As an admin, I want to add a child in any class</td><td>High</td></tr>
+<tr><td>A-08</td><td>As an admin, I want to remove a child from any class</td><td>High</td></tr>
+<tr><td>A-09</td><td>As an admin, I want to add a teacher in any class</td><td>High </td></tr>
+<tr><td>A-10</td><td>As an admin, I want to remove a teacher from any class</td><td>High</td></tr>
+
+
+
+</table>
+<!-- end of Admin Table-->
+
+
+</body>
+</html>
+
+* <a id ="technicaldecisions">Technical Decisions</a>
+<ol>
+  <li>Front End : Javascript with Jquery, HTML, CSS</li>
+  <li>Back End : Golang</li>
+  <li>Database : MySQL or PostgreSQL</li>
+</ol>
+
