@@ -1,13 +1,3 @@
-# Meetings
-1. **Week one**
-* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-1-meeting-1)
-* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-1-meeting-2)
-* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-1-meeting-3)
-
-2. **Week two**
-* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-2-meeting-1)
-* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-2-meeting-2)
-* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-2-meeting-3)
 
 # Backlog
 ## [Backlog](https://github.com/DPigeon/SOEN341-Project/wiki/Backlog)
@@ -29,6 +19,17 @@
 
 ##  [Milestone: 2](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-2)
 * [Sprint 2 User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/sprint-2-user-stories)
+
+1. **Week three**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-3-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-3-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-3-meeting-3)
+
+2. **Week four**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-3)
+
 ##  [Milestone: 3](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-3)
 ##  [Milestone: 4](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-4)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
