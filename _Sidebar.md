@@ -16,7 +16,7 @@
 ## [Milestone: 1](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1)
 * [User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/#userstories)
 * [Technical decisions](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-1/#technicaldecisions)
-# Meetings
+
 1. **Week one**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-1-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-1-meeting-2)
