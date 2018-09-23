@@ -20,12 +20,12 @@
 ##  [Milestone: 2](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-2)
 * [Sprint 2 User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/sprint-2-user-stories)
 
-1. **Week three**
+3. **Week three**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-3-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-3-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-3-meeting-3)
 
-2. **Week four**
+4. **Week four**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-3)
