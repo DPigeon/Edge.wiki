@@ -45,7 +45,7 @@
 <table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
-<tr><td>A-01</td><td>As an admin, I want to log into the system</td><td>High</td></tr>
+<tr><td>A-01</td><td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-an-admin,-I-want-to-log-into-the-system">As an admin, I want to log into the system</a></td><td>High</td></tr>
 <tr><td>A-02</td><td>As an admin, I want to change the password of any account</td><td>High</td></tr>
 <tr><td>A-03</td><td>As an admin, I want to create accounts (for any parents, teacher or admin)</td><td>High</td></tr>
 <tr><td>A-04</td><td>As an admin, I want to be able to retrieve my password</td><td>Medium</td></tr>
