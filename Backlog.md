@@ -25,8 +25,8 @@
 <!-- start of Teachers Table-->
 <table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
-<tr><td>T-00</td> <td>As a teacher, I want sign up to the system</td> <td>High</td></tr>
-<tr><td>T-01</td> <td>As a teacher, I want to log into the system</td> <td>High</td></tr>
+<tr><td>T-00</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-sign-up-to-the-system">As a teacher, I want sign up to the system<a/></td> <td>High</td></tr>
+<tr><td>T-01</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-log-into-the-system">As a teacher, I want to log into the system<a/></td> <td>High</td></tr>
 <tr><td>T-02</td> <td>As a teacher, I want to be able to change my password</td> <td>High</td></tr>
 <tr><td>T-03</td> <td>As a teacher, I want to be able to retrieve my password</td> <td>Medium</td></tr>
 <tr><td>T-04</td> <td>As a teacher, I want to create a class</td> <td>High</td></tr>
