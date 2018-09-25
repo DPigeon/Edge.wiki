@@ -69,7 +69,7 @@
 * <a id ="technicaldecisions">Technical Decisions</a>
 <ol>
   <li>Front End : Javascript with Jquery, HTML, CSS</li>
-  <li>Back End : Golang</li>
+  <li>Back End : Golang using Protobuf</li>
   <li>Database : MySQL </li>
 </ol>
 
