@@ -6,4 +6,4 @@ There are the tasks:
 - [Create input validation on the server and front-end side(regex)](https://github.com/DPigeon/SOEN341-Project/issues/8)
 - [Check for duplicate data on the back end]
 - [Create an email verification process]
-- [investigate ORM vs PQ driver]
+- [Investigate ORM vs PQ driver]
