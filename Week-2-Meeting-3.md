@@ -1,16 +1,17 @@
-# Location: In front of H 433
-## Date: 19/09/2018
-### Time: 11:30 pm - 11:45 pm
+# Location: In TA Session
+## Date: 21/09/2018
+### Time: 3:00 pm - 4:30 pm
 ### Attendees: All group members
 Agenda:
-1. Review of the last sprint
-2. Discussion on agendas for the next meeting 
+1. Talk about the database 
+2. Divide the tasks for everyone in the team 
 
 Action Item:
-1. Search for a better tool to track software process
+1. We chose a Product Owner: David
+2. We chose a Scrum Master: Ribal
+3. We broke down user stories into small tasks in the issues
 
 
 Others:
-1. Next meeting on Friday after TA session
-2. We need to choose one Product Owner and one Scrum Master for the team
-3. We need to break down user stories in multiple small tasks
+1. Next meeting on Monday in the library
+2. We would like to use ZenHub as a way to manage our issues on Github
