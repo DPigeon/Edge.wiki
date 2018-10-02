@@ -10,4 +10,6 @@ Things done:
 - We decided on a new user story to be added (posts and comments)
 - We broke down issues for that user story
 
+Others:
+We decided to officially use MySQL for our database.
 
