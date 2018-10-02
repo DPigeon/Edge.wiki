@@ -1,1 +1,4 @@
-a
+-postcondition of the user stories for acceptance test
+-pull request (test integration) 
+-continuous integration (pass or fail) 
+-useTravisCI
