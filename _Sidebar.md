@@ -29,7 +29,7 @@
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-4-meeting-3)
-## [Sprint 3: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-3:-Future-works)
+- **Other:** [Sprint 3: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-3:-Future-works)
 
 ##  [Milestone: 3](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-3)
 ##  [Milestone: 4](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-4)
