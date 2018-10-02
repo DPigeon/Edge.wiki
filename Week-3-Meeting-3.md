@@ -8,8 +8,9 @@ Agenda:
 
 
 Action Item:
+1. creating the dashboard
 
 
 
 Others:
-1. Please take a note of our level of dedication!!!
+next meeting on Friday
