@@ -69,6 +69,6 @@
 <ol>
   <li>Front End : Javascript with Jquery, HTML, CSS</li>
   <li>Back End : Golang</li>
-  <li>Database : MySQL or PostgreSQL</li>
+  <li>Database : MySQL</li>
 </ol>
 
