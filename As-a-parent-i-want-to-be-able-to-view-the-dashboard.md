@@ -1,1 +1,5 @@
-a
+- Profile Picture
+- Calendar
+- Posts & Comments
+- Announcements
+- Student Profiles
