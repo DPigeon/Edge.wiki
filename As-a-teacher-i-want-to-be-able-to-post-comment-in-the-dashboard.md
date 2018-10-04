@@ -1,1 +1,4 @@
-a
+- [A field to post comments](https://github.com/DPigeon/SOEN341-Project/issues/11)
+- [Button](https://github.com/DPigeon/SOEN341-Project/issues/11)
+- [Unique backend ID of each post](https://github.com/DPigeon/SOEN341-Project/issues/11)
+- [Implementing posts and comment on the backend](https://github.com/DPigeon/SOEN341-Project/issues/11)
