@@ -1,5 +1,5 @@
 - <a href="https://github.com/DPigeon/SOEN341-Project/issues/18">Place for Profile Picture</a>
 - <a href="https://github.com/DPigeon/SOEN341-Project/issues/17">Place for Calendar Date</a>
 - <a href="https://github.com/DPigeon/SOEN341-Project/issues/11">Posts & Comments</a>
-- <a href="https://github.com/DPigeon/SOEN341-Project/issues/19">Place for Announcements</a>
-- Place for Student Profiles
+- <a href="https://github.com/DPigeon/SOEN341-Project/issues/20">Place for Announcements</a>
+- <a href="https://github.com/DPigeon/SOEN341-Project/issues/19">Place for Student Profiles</a>
