@@ -8,7 +8,7 @@
 
 <tr><td>P-00</td><td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-sign-up">As a parent, I want to sign up into the system</a></td> <td> High</td></tr>
 <tr><td>P-01</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-log-into-the-system">As a parent, I want to log into the system</a></td> <td> High</td></tr>
-<tr><td>P-02</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-be-able-to-change-my-password">As a parent, I want to be able to change my password,<a/></td> <td> High</td></tr>
+<tr><td>P-02</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-be-able-to-change-my-password">As a parent, I want to be able to change my password<a/></td> <td> High</td></tr>
 <tr><td>P-03</td> <td>As a parent, I want to be able to retrieve my password</td> <td> 	Medium</td></tr>
 <tr><td>P-04</td> <td>As a parent, I want to view the profile of my children</td> <td> 	High</td></tr>
 <tr><td>P-05</td> <td>As a parent, I want to view the academic grades of my children</td> <td> 	Medium</td></tr>
