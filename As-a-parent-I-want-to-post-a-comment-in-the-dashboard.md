@@ -1,0 +1,4 @@
+- A field to post comments
+- Button
+- Unique backend ID of each posts
+- Implementing posts and comment on backend.
