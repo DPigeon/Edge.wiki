@@ -1,1 +1,3 @@
--
+- Validation on backend
+- Validation on frontend
+- AJAX request test for front end
