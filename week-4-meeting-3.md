@@ -13,3 +13,4 @@
 
 Others:
 - Next meeting this Friday
+- Reviewing our whole Sprint 2
