@@ -17,7 +17,10 @@
 <tr><td>P-08</td> <td>As a parent, I want to be able to contact an admin</td> <td> Medium</td></tr>
 <tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td></tr>
 <tr><td>P-10</td> <td>	As a parent, I want to set alert messages to receive a notification or email on set conditions (For example, if a grade below X is uploaded to my child’s profile)</td> <td> Low</td></tr> 
+<tr><td>P-11</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-i-want-to-be-able-to-view-the-dashboard"<a> As a parent, i want to be able to view the dash board</td> <td> Medium</td></tr>
+<tr><td>P-12</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-i-want-to-post-a-comment-in-the-dashboard"<a> As a parent, i want to post a comment in the dashboard</td> <td> Low</td></tr>
 </table>
+
 
 <!-- end of Parent Table-->
 
@@ -37,6 +40,8 @@
 <tr><td>T-08</td> <td>As a teacher, I want to be able to contact an admin</td> <td>Medium</td></tr>
 <tr><td>T-09</td> <td>As a teacher, I want to send a private message to a parent of a child of my class</td> <td>Medium</td></tr>
 <tr><td>T-10</td> <td>As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td></tr>
+<tr><td>T-11</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-be-able-to-view-the-dashboard"<a> As a teacher, i want to be able to view the dashboard</td> <td> Medium </td></tr>
+<tr><td>T-12</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-be-able-to-post-comment-in-the-dashboard"<a> As a teacher, i want to post a comment in the dashboard</td> <td> Low</td></tr>
 </table>
 <!-- end of Teacher Table-->
 
