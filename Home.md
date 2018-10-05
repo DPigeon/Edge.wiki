@@ -1,4 +1,4 @@
-**Welcome to the SOEN341-Project wiki!**
+## Welcome to the SOEN341-Project wiki!
 
 The project for this Software Process SOEN341 is to design a software that allows
 parents to communicate with teachers and vice versa. The main purpose of the
