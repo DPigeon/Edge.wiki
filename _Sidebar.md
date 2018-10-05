@@ -38,11 +38,13 @@
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-4)
 
 6. **Week six**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-4)
 
 ##  [Milestone: 4](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-4)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
