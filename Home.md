@@ -1,5 +1,14 @@
 ## Welcome to the SOEN341-Project wiki!
 
+Team members:
+
+David (DPigeon): Product Owner
+Ribal (ribal-aladeeb): Scrum Master
+Maria (ahmedmaria)
+Ruslan (Ruslan Sinyavsky)
+Anas (AnasBuyumad)
+Marwan (marwan011)
+
 The project for this Software Process SOEN341 is to design a software that allows
 parents to communicate with teachers and vice versa. The main purpose of the
 software is to help parents to keep informed about their children academic progress,
