@@ -10,5 +10,4 @@ academic progress. It also allows them to create messages for the child’s teac
 teacher dashboard allows teachers to see a list of all the students and add/modify
 students’ information and communicate with students’ parents.
 
-## Once you access the website, you will be redirected to this index page.
-![Picture 1](https://user-images.githubusercontent.com/37888675/46450777-17cf0b00-c761-11e8-8d36-53d44390c2d8.jpg)
+### [Overview 2](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-2)
