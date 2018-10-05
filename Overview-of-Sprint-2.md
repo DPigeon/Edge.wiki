@@ -7,11 +7,12 @@
 ### You can login:
 ![Picture 3](https://user-images.githubusercontent.com/37888675/46512134-5bd51500-c820-11e8-996e-f423ca4366f8.png)
 
-Next, when you login, you can access the dashboard:
+### Next, when you login, you can access the dashboard:
 ![Picture 4](https://user-images.githubusercontent.com/37888675/46512270-f33a6800-c820-11e8-90ae-d4334e201551.png)
 
-Finally, you can post and comment on the dashboard:
+### Finally, you can post
 ![Picture 5](https://user-images.githubusercontent.com/37888675/46512326-53310e80-c821-11e8-8f71-100d144c9e2b.png)
 
+### and comment on the dashboard.
 ![Picture 6](https://user-images.githubusercontent.com/37888675/46512327-53310e80-c821-11e8-81b8-991e3346510b.png)
 
