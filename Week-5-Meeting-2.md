@@ -1,11 +1,19 @@
-# Location: Inside H 433
+# Location: Downstairs H Building
 ## Date: 09/10/2018
-### Time: 10:30 am - 11:00 am
+### Time: 14:00 PM - 15:00 PM
 ### Attendees: Maria, David, Marwan, Ruslan, Ribal and Anas
 
 ### Action Item:
 
+- We must use new technologies so that front-end & back-end integrates better.
+- Thought of using ReactJS and NodeJS.
+- Using Moka, Express as back-end for testing.
+
 ### Agenda:
 
+- Learn ReactJS for front-end developers
+- Learn NodeJS for back-end developers
 
 Others:
+
+- Next meeting on wednesday.
