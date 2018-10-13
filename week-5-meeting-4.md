@@ -16,6 +16,6 @@
 Others:
 
 This is the file we made for this meeting:
-![Picture](https://user-images.githubusercontent.com/37888675/46909056-48017100-cefa-11e8-8801-abbbdffbf31f.png)
+![Picture](https://user-images.githubusercontent.com/37888675/46909070-8e56d000-cefa-11e8-8924-e4ab247cd355.png)
 
 - Next meeting on monday.
