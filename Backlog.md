@@ -29,7 +29,7 @@
 ## Teachers:
 <!-- start of Teachers Table-->
 <table>
-<tr><th>ID</th><th>User Stories</th><th>Prioritity</th><th>storypoints</th></tr>
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th><th>Story Points</th></tr>
 <tr><td>T-00</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-sign-up-to-the-system">As a teacher, I want sign up to the system<a/></td> <td>High</td><th>storypoints</th></tr>
 <tr><td>T-01</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-log-into-the-system">As a teacher, I want to log into the system<a/></td> <td>High</td><th>storypoints</th></tr>
 <tr><td>T-02</td> <td>As a teacher, I want to be able to change my password</td> <td>High</td><th>storypoints</th></tr>
