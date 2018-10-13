@@ -4,7 +4,7 @@
 <html><head>
 <!-- start of Parent Table-->
 <table>
-<tr><th>ID</th><th>User Stories</th><th>Prioritity</th> <th>story points</th> </tr>
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th> <th>Story Points</th> </tr>
 
 <tr><td>P-00</td><td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-sign-up">As a parent, I want to sign up into the system</a></td> <td> High</td><th>storypoints</th></tr>
 <tr><td>P-01</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-log-into-the-system">As a parent, I want to log into the system</a></td> <td> High</td><th>storypoints</th></tr>
