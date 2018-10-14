@@ -1,6 +1,6 @@
 # Location: Downstairs H Building
 ## Date: 09/10/2018
-### Time: 14:00 PM - 15:00 PM
+### Time: 2:00 PM - 3:00 PM
 ### Attendees: Maria, David, Marwan, Ruslan, Ribal and Anas
 
 ### Action Item:
