@@ -1,6 +1,6 @@
 # Location: Inside H 433
 ## Date: 05/10/2018
-### Time: 14:45 - 17:00 PM
+### Time: 02:45 PM - 5:00 PM
 ### Attendees: Maria, David, Marwan, Ruslan, Ribal and Anas
 
 ### Action Item:
