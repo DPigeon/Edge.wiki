@@ -33,7 +33,7 @@
 - **Other:** [Sprint 3: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-3:-Future-works)
 
 ##  [Milestone: 3](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-3)
-
+* [Sprint 3: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-3-user-stories)
 5. **Week five**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-2)
@@ -45,7 +45,6 @@
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-3)
 * [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-4)
-* [Sprint 3: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-3-user-stories)
 * [Sprint 4: Future Works](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-4)
 ##  [Milestone: 4](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-4)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
