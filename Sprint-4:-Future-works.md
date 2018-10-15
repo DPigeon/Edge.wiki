@@ -14,8 +14,8 @@
 
 - Still learning ReactJS (David, Marwan, Maria and Ruslan) and NodeJS (Ribal and Anas)
 - Breaking the user stories down into tasks and prioritize them 
-- calculate story points for user stories
-- opening issues in GitHub 
+- Calculate story points for user stories
+- Opening issues in GitHub 
 
 Others:
 
