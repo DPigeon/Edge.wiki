@@ -1,7 +1,7 @@
 <html><head>
 <!-- start of the Table-->
 <table>
-<tr><th>ID</th><th>User Stories</th><th>Prioritity</th><td>story points</td></tr>
+<tr><th>ID</th><th>User Stories</th><th>Prioritity</th><td>Story Points</td></tr>
 
 
 <tr><td>P-06</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-send-private-messages-to-teachers-of-classes-my-children-are-taking">As a parent, I want to send private messages to teachers of classes my children are taking</td> <td> High</td><th>18</th></tr>
