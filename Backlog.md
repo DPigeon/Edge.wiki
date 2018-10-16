@@ -13,8 +13,8 @@
 <tr><td>P-04</td> <td>As a parent, I want to view the profile of my children</td> <td> 	High</td><th>2</th></tr>
 <tr><td>P-05</td> <td>As a parent, I want to view the academic grades of my children</td> <td> 	Medium</td><th>storypoints</th></tr>
 <tr><td>P-06</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-send-private-messages-to-teachers-of-classes-my-children-are-taking">As a parent, I want to send private messages to teachers of classes my children are taking</td> <td> Medium</td><th>18</th></tr>
-<tr><td>P-##</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-view-my-profile">As a parent, I want to view my profile</td> <td> Medium</td><th>2</th></tr>
-<tr><td>P-##</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-modify-my-profile">As a parent, I want to modify my profile</td> <td> Medium</td><th>3</th></tr>
+<tr><td>P-13</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-view-my-profile">As a parent, I want to view my profile</td> <td> Medium</td><th>2</th></tr>
+<tr><td>P-14</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-modify-my-profile">As a parent, I want to modify my profile</td> <td> Medium</td><th>3</th></tr>
 <tr><td>P-07</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-view-any-public-message-posted-by-either-a-teacher-of-a-class-my-children-are-taking-or-an-admin">As a parent, I want to view any public message posted by either a teacher of a class my children are taking or an admin</td> <td> High</td><th>storypoints</th></tr>
 <tr><td>P-08</td> <td>As a parent, I want to be able to contact an admin</td> <td> Medium</td><th>storypoints</th></tr>
 <tr><td>P-09</td> <td>As a parent, I want to filter news feed by subject</td> <td> Low</td><th>storypoints</th></tr>
@@ -41,8 +41,8 @@
 <tr><td>T-07</td> <td>As a teacher, I want to update a child’s profile</td> <td>High</td><th>storypoints</th></tr>
 <tr><td>T-08</td> <td>As a teacher, I want to be able to contact an admin</td> <td>Medium</td><th>storypoints</th></tr>
 <tr><td>T-09</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-send-a-private-message-to-a-parent-of-a-child-of-my-class">As a teacher, I want to send a private message to a parent of a child of my class</td> <td>Medium</td><th>18</th></tr>
-<tr><td>T-##</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-view-my-profile">As a teacher, I want to view my profile</td> <td> Medium</td><th>2</th></tr>
-<tr><td>T-##</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-modify-my-profile">As a teacher, I want to modify my profile</td> <td> Medium</td><th>3</th></tr>
+<tr><td>T-13</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-view-my-profile">As a teacher, I want to view my profile</td> <td> Medium</td><th>2</th></tr>
+<tr><td>T-14</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-modify-my-profile">As a teacher, I want to modify my profile</td> <td> Medium</td><th>3</th></tr>
 <tr><td>T-10</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-post-public-messages-visible-by-every-parent-of-the-children-of-my-class">As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td><th>storypoints</th></tr>
 <tr><td>T-11</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-be-able-to-view-the-dashboard"<a> As a teacher, I want to be able to view the dashboard</td> <td> Medium </td><th>storypoints</th></tr>
 <tr><td>T-12</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-be-able-to-post-comment-in-the-dashboard"<a> As a teacher, I want to post a comment in the dashboard</td> <td> Medium</td><th>storypoints</th></tr>
