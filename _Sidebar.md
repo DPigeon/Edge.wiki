@@ -38,7 +38,7 @@
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-3)
-* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-4:-Future-works)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-5-meeting-4)
 
 6. **Week six**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-6-meeting-1)
