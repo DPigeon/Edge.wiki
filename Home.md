@@ -20,3 +20,4 @@ teacher dashboard allows teachers to see a list of all the students and add/modi
 students’ information and communicate with students’ parents.
 
 ### [Sprint 2 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-2)
+### [Sprint 3 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-3)
