@@ -2,6 +2,8 @@
 ## Date: 21/09/2018
 ### Time: 3:00 pm - 4:30 pm
 ### Attendees: All group members
+Scrum Marter: Anas
+Product owner: David
 Agenda:
 1. Talk about the database (we are going to use MySQL) 
 2. Divide the tasks for everyone in the team 
