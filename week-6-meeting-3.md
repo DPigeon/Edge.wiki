@@ -1,4 +1,3 @@
-# two different meetings for front and back end
 # Location: Library building room 328
 ## Date: 15/10/2018
 ### Time: 1:00 AM - 2:30 PM
