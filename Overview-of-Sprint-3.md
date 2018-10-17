@@ -4,7 +4,7 @@ Here is our design for sprint 3:
 
 Once the user clicks on the dashboard top middle button with a letter on it, he will be redirected to his main box:
 
-IMG (marwan)
+![Picture](https://user-images.githubusercontent.com/37888675/47121388-7b1c6b00-d240-11e8-8696-fb8c0cfd15b7.jpg)
 
 Then, the inbox messages pops up.
 
