@@ -2,6 +2,8 @@
 # Location: In H building
 ## Date: 13/10/2018
 ### Time: 11:30 AM - 12:30 PM
+Scrum Marter: Anas
+Product owner: David
 ### Attendees: David, Marwan, Ruslan, Maria
 
 ### Agenda:
