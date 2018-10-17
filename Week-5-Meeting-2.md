@@ -2,6 +2,8 @@
 ## Date: 09/10/2018
 ### Time: 2:00 PM - 3:00 PM
 ### Attendees: Maria, David, Marwan, Ruslan, Ribal and Anas
+Scrum Marter: Anas
+Product owner: David
 
 ### Action Item:
 
