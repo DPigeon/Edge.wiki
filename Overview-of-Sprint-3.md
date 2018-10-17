@@ -1,0 +1,23 @@
+Here is our design for sprint 3:
+
+## Private Communication
+
+Once the user clicks on the dashboard top middle button with a letter on it, he will be redirected to his main box:
+
+IMG (marwan)
+
+Then, the inbox messages pops up.
+
+![Picture](https://user-images.githubusercontent.com/37888675/46974706-c7c24380-d092-11e8-9520-98e308a25526.png)
+
+Each threads can be opened with a link. We click on any message and we go to the thread itself.
+
+![Picture](https://user-images.githubusercontent.com/37888675/47109072-4944dd80-d21b-11e8-8af2-03fad90ffa03.png)
+
+Also, the user can modify his profile.
+
+IMG
+
+And view his profile.
+
+IMG
