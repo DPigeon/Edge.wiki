@@ -14,6 +14,8 @@ Each threads can be opened with a link. We click on any message and we go to the
 
 ![Picture](https://user-images.githubusercontent.com/37888675/47109072-4944dd80-d21b-11e8-8af2-03fad90ffa03.png)
 
+## Profile
+
 Also, the user can modify his profile.
 
 IMG
