@@ -2,12 +2,14 @@
 ## Date: 12/10/2018
 ### Time: 14:45 PM - 16:00 PM
 ### Attendees: Maria, David, Ruslan, Ribal and Anas
+Scrum Marter: Anas
+Product owner: David
 
 ### Action Item:
 
 - Divided the user stories into issues on GitHub
 - Assigned story points to each issue
-- Talked about assigning work to each of members
+- Talked about assigning work to each of the members
 
 ### Agenda:
 
