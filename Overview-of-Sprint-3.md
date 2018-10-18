@@ -16,10 +16,6 @@ Each threads can be opened with a link. We click on any message and we go to the
 
 ## Profile
 
-Also, the user can modify his profile.
+Also, the user can modify his profile and view it.
 
-IMG
-
-And view his profile.
-
-IMG
+![Picture](https://user-images.githubusercontent.com/37888675/47128881-22a99580-d261-11e8-9bdf-7008f71ac71d.jpg)
