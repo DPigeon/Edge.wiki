@@ -1,7 +1,7 @@
 # Location: Library building room 328
 ## Date: 17/10/2018
 ### Time: 11:30 AM - 11:45 PM
-Scrum Marter: Anas
+Scrum Master: Anas
 Product owner: David
 ### Attendees: David, Marwan, Ruslan, Ribal, Anas, Maria
 
