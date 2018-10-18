@@ -7,8 +7,8 @@ Product owner: David
 
 ### Agenda:
 
--Sprint review
--discussion about integration 
+- Sprint review
+- Discussion about integration 
 
 ### Action Item:(continue with same tasks)
 - user profile (Ruslan, Maria)
