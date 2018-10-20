@@ -21,3 +21,4 @@ students’ information and communicate with students’ parents.
 
 ### [Sprint 2 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-2)
 ### [Sprint 3 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-3)
+![BurndownChart](https://user-images.githubusercontent.com/37888675/47258324-b3ea5900-d467-11e8-8f7b-868ba103373b.jpg)
