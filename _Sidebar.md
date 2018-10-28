@@ -48,5 +48,21 @@
 - **Sprint Overview:** [Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-3)
 - **Other:** [Sprint 4: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-4:-Future-works)
 ##  [Milestone: 4](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-4)
+* [Sprint 4: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-4-user-stories)
+7. **Week seven**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-4)
+* [Meeting: 5](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-5)
+
+8. **Week eight**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-8-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-8-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-8-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-8-meeting-4)
+* [Meeting: 5](https://github.com/DPigeon/SOEN341-Project/wiki/week-8-meeting-5)
+- **Sprint Overview:** [Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-4)
+- **Other:** [Sprint 5: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5:-Future-works)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
 ##  [Milestone: 6](https://github.com/DPigeon/SOEN341-Project/wiki/milestone/6)
