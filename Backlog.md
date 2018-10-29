@@ -49,9 +49,9 @@
 </table>
 <!-- end of Teacher Table-->
 
-## Admin:
+ <!-- ## Admin:
 <!-- start of Admin Table-->
-<!-- <table>
+ <table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
 <tr><td>A-01</td><td>As an admin, I want to log into the system</td><td>High</td></tr>
@@ -69,7 +69,8 @@
 
 
 </table>
-<!-- end of Admin Table--> -->
+<!-- end of Admin Table--> 
+-->
 
 
 </body>
