@@ -21,9 +21,9 @@
 <tr><td>P-10</td> <td>	As a parent, I want to set alert messages to receive a notification or email on set conditions (For example, if a grade below X is uploaded to my child’s profile)</td> <td> Low</td><th>storypoints</th></tr> 
 <tr><td>P-11</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-i-want-to-be-able-to-view-the-dashboard"<a> As a parent, I want to be able to view the dash board</td> <td> Medium</td><th>storypoints</th></tr>
 <tr><td>P-12</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-i-want-to-post-a-comment-in-the-dashboard"<a> As a parent, I want to post a comment in the dashboard</td> <td> Medium</td><th>storypoints</th></tr>
-<tr><td>P-13</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-post-pictures-on-my-and-my-friend's-wall"<a> As a parent, I want to be able to post pictures on my and my friend's wall </td> <td> Medium</td><th>storypoints</th></tr>
-<tr><td>P-14</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-I-want-to-like-or-dislike-my-and-my-friend%27s-posts/_edit"<a> As a parent, I want to like or dislike my or my friends posts.</td> <td> Low</td><th>storypoints</th></tr>
-<tr><td>P-15</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-i-want-to-create-groups"<a> As a parent, I want to create groups</td> <td> Medium</td><th>storypoints</th></tr>
+<tr><td>P-15</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent,-I-want-to-post-pictures-on-my-and-my-friend's-wall"<a> As a parent, I want to be able to post pictures on my and my friend's wall </td> <td> Medium</td><th>storypoints</th></tr>
+<tr><td>P-16</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-I-want-to-like-or-dislike-my-and-my-friend%27s-posts/_edit"<a> As a parent, I want to like or dislike my or my friends posts.</td> <td> Low</td><th>storypoints</th></tr>
+<tr><td>P-17</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-parent-i-want-to-create-groups"<a> As a parent, I want to create groups</td> <td> Medium</td><th>storypoints</th></tr>
 
 </table>
 
@@ -50,9 +50,9 @@
 <tr><td>T-10</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher,-I-want-to-post-public-messages-visible-by-every-parent-of-the-children-of-my-class">As a teacher, I want to post public messages visible by every parent of the children of my class</td> <td>Medium</td><th>storypoints</th></tr>
 <tr><td>T-11</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-be-able-to-view-the-dashboard"<a> As a teacher, I want to be able to view the dashboard</td> <td> Medium </td><th>storypoints</th></tr>
 <tr><td>T-12</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-be-able-to-post-comment-in-the-dashboard"<a> As a teacher, I want to post a comment in the dashboard</td> <td> Medium</td><th>storypoints</th></tr>
-<tr><td>T-13</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-I-want-to-post-pictures-on-my-and-my-friend's-wall"<a> As a teacher, I want to be able to post pictures on my and my friend's wall </td> <td> Medium</td><th>storypoints</th></tr>
-<tr><td>T-14</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-I-want-to-like-or-dislike-my-and-my-friend%27s-posts/_edit"<a> As a teacher, I want to like or dislike my or my friends posts.</td> <td> Low</td><th>storypoints</th></tr>
-<tr><td>T-15</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-create-groups"<a> As a teacher, I want to create groups</td> <td> Medium</td><th>storypoints</th></tr>
+<tr><td>T-15</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-I-want-to-post-pictures-on-my-and-my-friend's-wall"<a> As a teacher, I want to be able to post pictures on my and my friend's wall </td> <td> Medium</td><th>storypoints</th></tr>
+<tr><td>T-16</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-I-want-to-like-or-dislike-my-and-my-friend%27s-posts/_edit"<a> As a teacher, I want to like or dislike my or my friends posts.</td> <td> Low</td><th>storypoints</th></tr>
+<tr><td>T-17</td> <td><a href="https://github.com/DPigeon/SOEN341-Project/wiki/As-a-teacher-i-want-to-create-groups"<a> As a teacher, I want to create groups</td> <td> Medium</td><th>storypoints</th></tr>
 
 </table>
 <!-- end of Teacher Table-->
