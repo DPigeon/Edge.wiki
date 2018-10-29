@@ -51,7 +51,7 @@
 
 ## Admin:
 <!-- start of Admin Table-->
-<table>
+<!-- <table>
 <tr><th>ID</th><th>User Stories</th><th>Prioritity</th></tr>
 
 <tr><td>A-01</td><td>As an admin, I want to log into the system</td><td>High</td></tr>
@@ -69,7 +69,7 @@
 
 
 </table>
-<!-- end of Admin Table-->
+<!-- end of Admin Table--> -->
 
 
 </body>
@@ -77,8 +77,8 @@
 
 * <a id ="technicaldecisions">Technical Decisions</a>
 <ol>
-  <li>Front End : Javascript with Jquery, HTML, CSS</li>
-  <li>Back End : Golang</li>
+  <li>Front End : React, HTML, CSS</li>
+  <li>Back End : NodeJS</li>
   <li>Database : MySQL </li>
 </ol>
 
