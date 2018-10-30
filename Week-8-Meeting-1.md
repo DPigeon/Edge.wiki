@@ -10,7 +10,7 @@ Scrum Master: Marwan, Product Owner: David
 
 ### Agenda:
 - Discussion on Integration
-- Discussion on work of background
+- Discussion on the works need to be done for background
 
 ### Others:
 - Next meeting on 28/10/2018
