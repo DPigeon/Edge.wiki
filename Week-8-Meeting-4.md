@@ -2,7 +2,7 @@
 ## Date: 30/10/2018
 ### Time: 2 pm - 4 pm
 ### Attendees: Marwan, Anas, Ribal, David, Maria
-
+Scrum Master: Marwan, Product Owner: David
 ### Action Item:
 - Integrate the new system with backend
 - Continue working on features of sprint 4.
