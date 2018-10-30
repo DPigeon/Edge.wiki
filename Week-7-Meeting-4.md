@@ -2,7 +2,7 @@
 ## Date: 24/10/2018
 ### Time: 2:30 pm- 3 pm
 ### Attendees: Marwan, Ruslan, David, Ribal, Anas(online), Maria
-
+Scrum Master: Marwan, Product Owner: David
 ### Action Item:
 - Change the profile page to react
 - Creating and authorizing token for the backend.
