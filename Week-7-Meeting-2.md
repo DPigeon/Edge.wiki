@@ -2,7 +2,7 @@
 ## Date: 21/10/2018
 ### Time: 12 pm -12:30 pm
 ### Attendees: Marwan, David, Ribal, Anas (online), Maria
-
+Scrum Master: Marwan, Product Owner: David
 ### Action Item:
 - Divide tasks for backend and frontend
 - change the dashboard to react
