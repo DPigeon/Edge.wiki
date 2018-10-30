@@ -4,7 +4,7 @@
 ### Attendees: All the group members.
 
 ### Agenda:
--Discussion on integration of the system.
+- Discussion on integration of the system.
 
 
 ### Action Item:
