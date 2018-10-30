@@ -4,7 +4,7 @@
 ### Attendees: Marwan, Anas, Ribal, David, Maria
 
 ### Action Item:
--Integrate the new system with backend
+- Integrate the new system with backend
 - Continue working on features of sprint 4.
 - Start implementing P-17 and T-17
 
