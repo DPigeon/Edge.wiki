@@ -66,7 +66,7 @@
 * <a id ="technicaldecisions">Technical Decisions</a>
 <ol>
   <li>Front End : React, HTML, CSS</li>
-  <li>Back End : NodeJS</li>
+  <li>Back End : NodeJS, JSON</li>
   <li>Database : MySQL </li>
 </ol>
 
