@@ -1,4 +1,4 @@
-# Location: Infront of H 413
+# Location: In front of H 413
 ## Date: 19/10/2018
 ### Time: 11:30 am - 11:45 am
 ### Attendees: All the group members.
