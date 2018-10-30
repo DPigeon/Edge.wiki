@@ -8,8 +8,8 @@
 - change the dashboard to react
 
 ### Agenda:
--changing the front-end from javascript to react 
-- How to get and post from the back-end using json
+- changing the front-end from javascript to react 
+- How to get and post from the back-end using JSON
 
 ### Others:
 Next meeting on 24/10/2018
