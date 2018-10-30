@@ -2,7 +2,7 @@
 ## Date: 22/10/2018
 ### Time: 12 pm -1 :30 pm
 ### Attendees: Marwan, David, Ribal, Anas (online), Maria
-
+Scrum Master: Marwan, Product Owner: David
 ### Action Item:
 - Story points for back-end tasks
 - change the dashboard to react
