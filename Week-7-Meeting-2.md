@@ -8,7 +8,7 @@
 - change the dashboard to react
 
 ### Agenda:
--changing the front-end from javascript to react 
+- changing the front-end from javascript to react 
 - How to get and post from the back-end
 
 ### Others:
