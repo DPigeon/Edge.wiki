@@ -2,7 +2,7 @@
 ## Date: 25/10/2018
 ### Time: 1 pm - 1:30 pm
 ### Attendees: Marwan, David, Ribal, Anas, Maria.
-
+Scrum Master: Marwan, Product Owner: David
 ### Action Item:
 - Change the profile page to react.
 - work on backend 
