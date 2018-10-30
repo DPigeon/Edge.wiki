@@ -11,7 +11,7 @@
 
 ### Agenda:
 - Integrate the system.
-- implement new features for sprint 4
+- Discussion on implementation of new features for sprint 4
 
 ### Others:
 - Next meeting on 31/10/2018
