@@ -49,9 +49,9 @@
 - **Other:** [Sprint 4: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-4:-Future-works)
 ##  [Milestone: 4](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-4)
 * [Sprint 4: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-4-user-stories)
-* [TravisCI Case #1](https://github.com/DPigeon/SOEN341-Project/wiki/TravisCI1)
-* [TravisCI Case #2](https://github.com/DPigeon/SOEN341-Project/wiki/TravisCI2)
-* [TravisCI Case #3](https://github.com/DPigeon/SOEN341-Project/wiki/TravisCI3)
+* [TravisCI Case #1](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%231)
+* [TravisCI Case #2](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%232)
+* [TravisCI Case #3](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%233)
 7. **Week seven**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-2)
