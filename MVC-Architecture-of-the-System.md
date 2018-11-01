@@ -1,0 +1,1 @@
+* [MVC Architecture of the system](https://github.com/DPigeon/SOEN341-Project/files/2537175/Untitled.Diagram.3.pdf)
