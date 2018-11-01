@@ -52,6 +52,8 @@
 * [TravisCI Case #1](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%231)
 * [TravisCI Case #2](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%232)
 * [TravisCI Case #3](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%233)
+
+* [System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System)
 7. **Week seven**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-7-meeting-2)
