@@ -4,7 +4,7 @@
 ### Attendees: All the members
 
 ### Action Item:
-- Continue working on the user open issues
+- Continue working on the open issues
 - Work on Architecture
 
 
