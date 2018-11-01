@@ -1,0 +1,7 @@
+- Work and see the Non-Functional Requirements
+- Increase our velocity (even though it increased by A LOT in this sprint)
+- Start to refactor
+- Architecture diagram
+- Enhance the profile, upload better pictures
+- Enhance groups
+- Continue to integrate with backend and frontend
