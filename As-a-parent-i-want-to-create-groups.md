@@ -7,7 +7,7 @@
 <tr><th>Front-04</th><th><a href="https://github.com/DPigeon/SOEN341-Project/issues/48"<a>On button click, make a group title form  </th><th> 1</th></tr>
 <tr><th>Front-04</th><th><a href="https://github.com/DPigeon/SOEN341-Project/issues/49"<a>On button click, Add the users to group  </th><th> 2</th></tr>
 <tr><th>Front-04</th><th><a href="https://github.com/DPigeon/SOEN341-Project/issues/49"<a>On button click, Confirm new group with a button (POST the group)  </th><th> 1</th></tr>
-<tr><th>Back-01</th><th><a href="https://github.com/DPigeon/SOEN341-Project/issues/49"<a>Link to Back end</th><th> 7</th></tr>
+<tr><th>Back-01</th><th><a href="https://github.com/DPigeon/SOEN341-Project/issues/49"<a>Link to Back end</th><th> 8</th></tr>
 
 </table>
 
