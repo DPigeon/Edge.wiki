@@ -1,1 +1,1 @@
-* [MVC Architecture of the system](https://github.com/DPigeon/SOEN341-Project/files/2537175/Untitled.Diagram.3.pdf)
+## Architecture of the system ![architecture](https://user-images.githubusercontent.com/9052955/47832251-b489c600-dd6a-11e8-86cd-fd08bac15c75.jpg)
