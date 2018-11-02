@@ -3,6 +3,8 @@
 ### Time: 2:30 pm - 2:45 Pm
 ### Attendees: All the members
 
+Scrum Master: Marwan, Product Owner: David
+
 ### Action Item:
 - Continue working on the open issues
 - Work on Architecture
