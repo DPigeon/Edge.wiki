@@ -8,6 +8,7 @@ Scrum Master: David, Product Owner: Maria
 - Work on the functionalities left from Sprint 4
    1. Individual Group page (David, Maria)
    2. Page with all the groups ( Marwan, Ruslan)
+   3. Post picture on Wall (Marwan)
 - Breaking down the user stories into tasks for front and back end
 - open issues in github
 - Assign story points to front-end tasks
