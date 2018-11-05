@@ -79,14 +79,14 @@
 * [TravisCI Case #5](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%238)
 * [Better System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System-Sprint-5)
 
-7. **Week nine**
+9. **Week nine**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-3)
 * [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-4)
 * [Meeting: 5](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-5)
 
-8. **Week ten**
+10. **Week ten**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-1)
 * [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-2)
 * [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-3)
