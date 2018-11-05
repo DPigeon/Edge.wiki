@@ -71,4 +71,27 @@
 - **Sprint Overview:** [Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-4)
 - **Other:** [Sprint 5: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5:-Future-works)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
+* [Sprint 5: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5-user-stories)
+* [TravisCI Case #1](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%234)
+* [TravisCI Case #2](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%235)
+* [TravisCI Case #3](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%236)
+* [TravisCI Case #4](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%237)
+* [TravisCI Case #5](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%238)
+* [Better System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System-Sprint-5)
+
+7. **Week nine**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-4)
+* [Meeting: 5](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-5)
+
+8. **Week ten**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-4)
+* [Meeting: 5](https://github.com/DPigeon/SOEN341-Project/wiki/week-10-meeting-5)
+- **Sprint Overview:** [Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-5)
+- **Other:** [Sprint 6: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-6:-Future-works)
 ##  [Milestone: 6](https://github.com/DPigeon/SOEN341-Project/wiki/milestone/6)
