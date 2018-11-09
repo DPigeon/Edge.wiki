@@ -27,3 +27,4 @@ students’ information and communicate with students’ parents.
 
 New logo:
 ![new project 2](https://user-images.githubusercontent.com/37126824/48288416-06e97780-e43a-11e8-894d-1e66c7742656.png)
+![new project 1](https://user-images.githubusercontent.com/37126824/48288439-24b6dc80-e43a-11e8-8b42-96e0353579b2.png)
