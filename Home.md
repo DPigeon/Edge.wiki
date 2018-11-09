@@ -24,3 +24,6 @@ students’ information and communicate with students’ parents.
 ![BurndownChart3](https://user-images.githubusercontent.com/37888675/47258324-b3ea5900-d467-11e8-8f7b-868ba103373b.jpg)
 ### [Sprint 4 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-4)
 ![BurntdownChart4](https://user-images.githubusercontent.com/37888675/47831613-a1c1c200-dd67-11e8-82b0-17e843b9e0fc.png)
+
+New logo:
+![new project 2](https://user-images.githubusercontent.com/37126824/48288416-06e97780-e43a-11e8-894d-1e66c7742656.png)
