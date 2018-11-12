@@ -2,7 +2,7 @@
 ## Date: 10/11/2018
 ### Time: 02:45 pm - 03:35 pm
 ### Attendees: David, Marwan
-Scrum Master: David, Product Owner: David
+Scrum Master: David, Product Owner: Maria
 ### Action Item:
 - Work on profile
 - Working on the group list
