@@ -9,7 +9,7 @@ Scrum Master: David, Product Owner: David
 - Made new functions for the create group page
 ### Agenda:
 - Discussion about the way we can fetch /users and /profiles
-- 
+- Constant TravisCI tests
 ### Others:
 
 - Next meeting on 12/11/2018
