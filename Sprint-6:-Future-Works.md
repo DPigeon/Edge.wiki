@@ -1,3 +1,3 @@
 - Make a new release for our project
 - Prepare to refactor everything
-- A 'friends' feature new user requirement probably ?
+- A 'friends' feature new user requirement probably?
