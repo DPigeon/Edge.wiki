@@ -5,12 +5,11 @@
 Scrum Master: David, Product Owner: Maria
 ### Action Item:
 - Open issues about notifications
-- Star working on notification
+- Star working on Groups and joining groups
 - Finish profile page
-- Work on group pages
 ### Agenda:
 - How notification will work
-- forget password feature for backend
+- how to handle comments and like dislike at backend
 ### Others:
 
 - Next meeting on 07/11/2018
