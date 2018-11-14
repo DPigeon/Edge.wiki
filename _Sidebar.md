@@ -78,6 +78,7 @@
 * [TravisCI Case #4](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%237)
 * [TravisCI Case #5](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%238)
 * [Better System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System-Sprint-5)
+* [Entity Relationship Diagram](https://github.com/DPigeon/SOEN341-Project/wiki/Entity-Relationship-Diagram)
 
 9. **Week nine**
 * [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-9-meeting-1)
