@@ -4,9 +4,11 @@
 ### Attendees: Marwan, David, Ribal, Ruslan, Anas
 Scrum Master: David, Product Owner: Maria
 ### Action Item:
-- 
+- Create table for comments, like dislike, posts.
+- Handle group request from backend
 ### Agenda:
--
+- How search functions should work
+- unfinished tasks from previous sprint
 ### Others:
 
 - Next meeting on 08/11/2018
