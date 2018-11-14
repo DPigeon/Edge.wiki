@@ -1,3 +1,5 @@
-- Make a new release for our project
-- Prepare to refactor everything
+- Make a new release for our project.
+- Prepare to refactor everything.
 - A 'friends' feature new user requirement probably?
+- Working on unfinished issues from previous sprints.
+- Work on metrics.
