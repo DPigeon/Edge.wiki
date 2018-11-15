@@ -5,7 +5,7 @@
 Scrum Master: David, Product Owner: Maria
 ### Action Item:
 - Open issues about notifications
-- Star working on Groups and joining groups
+- Start working on Groups and joining groups
 - Finish profile page
 ### Agenda:
 - How notification will work
