@@ -14,4 +14,4 @@ Scrum Master: David, Product Owner: Maria
 - 
 ### Others:
 
-- Next meeting on 09/11/2018
+- Next meeting on 10/11/2018
