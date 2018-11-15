@@ -4,8 +4,8 @@
 ### Attendees: David, Ruslan, Maria, Ribal, Marwan
 Scrum Master: David, Product Owner: Maria
 ### Action Item:
-- Finish the architecture
-- Finish the entity diagram
+- Finish the architecture (David, Ruslan, Maria)
+- Finish the entity diagram (Ribal, Maria)
 - Fix the posted bugs 
 - Work on the profile page
 - Work on integration 
