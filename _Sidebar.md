@@ -72,11 +72,7 @@
 - **Other:** [Sprint 5: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5:-Future-works)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
 * [Sprint 5: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5-user-stories)
-* [TravisCI Case #1](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%234)
-* [TravisCI Case #2](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%235)
-* [TravisCI Case #3](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%236)
-* [TravisCI Case #4](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%237)
-* [TravisCI Case #5](https://github.com/DPigeon/SOEN341-Project/wiki/Travis-Continuous-Integration-%238)
+
 * [Better System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System-Sprint-5)
 * [Entity Relationship Diagram](https://github.com/DPigeon/SOEN341-Project/wiki/Entity-Relationship-Diagram)
 
