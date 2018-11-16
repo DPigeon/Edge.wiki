@@ -2,4 +2,6 @@
 - Prepare to refactor everything.
 - A 'friends' feature new user requirement probably?
 - Working on unfinished issues from previous sprints.
+- Wrap up the not finished issues.
+- Prepare for the presentation.
 - Work on metrics.
