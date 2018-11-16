@@ -5,12 +5,12 @@ Our web application is called **Edge**.
 
 Team members:
 
-David (DPigeon): Product Owner
-Ribal (ribal-aladeeb): Scrum Master
-Maria (ahmedmaria)
-Ruslan (Ruslan Sinyavsky)
-Anas (AnasBuyumad)
-Marwan (marwan011)
+1. David (DPigeon): Product Owner
+2. Ribal (ribal-aladeeb): Scrum Master
+3. Maria (ahmedmaria)
+4. Ruslan (Ruslan Sinyavsky)
+5. Anas (AnasBuyumad)
+6. Marwan (marwan011)
 
 The project for this Software Process SOEN341 is to design a software that allows
 parents to communicate with teachers and vice versa. The main purpose of the
