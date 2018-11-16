@@ -1,4 +1,6 @@
-## Welcome to the SOEN341-Project wiki!
+## Welcome to the SOEN341-Project wiki ! Our web application is called **Edge**.
+
+![new project 1](https://user-images.githubusercontent.com/37126824/48288439-24b6dc80-e43a-11e8-8b42-96e0353579b2.png)
 
 Team members:
 
@@ -25,8 +27,5 @@ students’ information and communicate with students’ parents.
 ### [Sprint 4 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-4)
 ![BurntdownChart4](https://user-images.githubusercontent.com/37888675/47831613-a1c1c200-dd67-11e8-82b0-17e843b9e0fc.png)
 
-New logo:
-![new project 2](https://user-images.githubusercontent.com/37126824/48288416-06e97780-e43a-11e8-894d-1e66c7742656.png)
-![new project 1](https://user-images.githubusercontent.com/37126824/48288439-24b6dc80-e43a-11e8-8b42-96e0353579b2.png)
 ### BurndownChart : Sprint5
 ![BurndownChart5](https://user-images.githubusercontent.com/9052955/48560094-109c3080-e8bb-11e8-9577-bd5a39a3ed9a.png)
