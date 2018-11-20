@@ -72,7 +72,6 @@
 - **Other:** [Sprint 5: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5:-Future-works)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
 * [Sprint 5: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5-user-stories)
-
 * [Better System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System-Sprint-5)
 * [Entity Relationship Diagram](https://github.com/DPigeon/SOEN341-Project/wiki/Entity-Relationship-Diagram)
 
