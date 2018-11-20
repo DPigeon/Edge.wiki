@@ -71,7 +71,7 @@
 - **Sprint Overview:** [Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-4)
 - **Other:** [Sprint 5: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5:-Future-works)
 ##  [Milestone: 5](https://github.com/DPigeon/SOEN341-Project/wiki/milestone-5)
-* [Sprint 5: User stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5-user-stories)
+* [Sprint 5: User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-5-user-stories)
 * [Better System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System-Sprint-5)
 * [Entity Relationship Diagram](https://github.com/DPigeon/SOEN341-Project/wiki/Entity-Relationship-Diagram)
 
@@ -91,3 +91,22 @@
 - **Sprint Overview:** [Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-5)
 - **Other:** [Sprint 6: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-6:-Future-works)
 ##  [Milestone: 6](https://github.com/DPigeon/SOEN341-Project/wiki/milestone/6)
+* [Sprint 6: User Stories](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-6-user-stories)
+* [Better System Architecture](https://github.com/DPigeon/SOEN341-Project/wiki/MVC-Architecture-of-the-System-Sprint-6)
+* [Entity Relationship Diagram](https://github.com/DPigeon/SOEN341-Project/wiki/Entity-Relationship-Diagram-Sprint-6)
+
+11. **Week eleven**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-11-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-11-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-11-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-11-meeting-4)
+* [Meeting: 5](https://github.com/DPigeon/SOEN341-Project/wiki/week-11-meeting-5)
+
+12. **Week twelve**
+* [Meeting: 1](https://github.com/DPigeon/SOEN341-Project/wiki/week-12-meeting-1)
+* [Meeting: 2](https://github.com/DPigeon/SOEN341-Project/wiki/week-12-meeting-2)
+* [Meeting: 3](https://github.com/DPigeon/SOEN341-Project/wiki/week-12-meeting-3)
+* [Meeting: 4](https://github.com/DPigeon/SOEN341-Project/wiki/week-12-meeting-4)
+* [Meeting: 5](https://github.com/DPigeon/SOEN341-Project/wiki/week-12-meeting-5)
+- **Sprint Overview:** [Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-6)
+- **Other:** [Sprint X: Future Work](https://github.com/DPigeon/SOEN341-Project/wiki/Sprint-X:-Future-works)
