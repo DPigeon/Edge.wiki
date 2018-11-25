@@ -1,6 +1,6 @@
-# Location: H building
+# Location: h 513 (TA session)
 ## Date: 16/11/2018
-### Time: 12 am - 12:45 pm
+### Time: 2:30 pm - 3:45 pm
 ### Attendees: Marwan, David, Maria, Ribal, Ruslan
 Scrum Master: Maria, Product Owner: David
 ### Action Item:
