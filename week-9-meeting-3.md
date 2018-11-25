@@ -1,16 +1,14 @@
 # Location: library 
-## Date: 6/11/2018
+## Date: 17/11/2018
 ### Time: 1 pm - 2 pm 
-### Attendees: Marwan, David, Ribal, Ruslan, Anas, Maria
-Scrum Master: David, Product Owner: Maria
+### Attendees: Marwan, David, Ribal, Anas, Maria
+Scrum Master: Maria, Product Owner: David
 ### Action Item:
-- Open issues about notifications
-- Start working on Groups and joining groups
-- Finish profile page
+- Open issues for sprint 6
+- download and try to run understand software
+- 
 ### Agenda:
-- How notification will work
-- how to handle comments and like dislike at backend
+- Learn about Metrics 
 ### Others:
 
-- Next meeting on 07/11/2018
-- Learn about ERP (for next meeting)
+- Next meeting on 19/11/2018
