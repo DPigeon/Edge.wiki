@@ -1,5 +1,5 @@
 ## Welcome to the SOEN341-Project wiki!
-Our web application is called **Edge**.
+Our web application is called **Edge Portal**.
 
 ![new project 1](https://user-images.githubusercontent.com/37126824/48288439-24b6dc80-e43a-11e8-8b42-96e0353579b2.png)
 
