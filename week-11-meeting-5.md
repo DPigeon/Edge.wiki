@@ -4,7 +4,8 @@
 ### Attendees: Marwan, David, Maria, Ribal, Ruslan
 Scrum Master: Maria, Product Owner: David
 ### Action Item:
-- exam so no action item
+- Talked about how we will divide the remaining tasks 
+- Because of the exam on friday, we will not do much this week
 
 ### Agenda:
 - exam so no agenda
