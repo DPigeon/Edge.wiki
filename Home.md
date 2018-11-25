@@ -1,16 +1,16 @@
-## Welcome to the SOEN341-Project wiki !
+## Welcome to the SOEN341-Project wiki!
 Our web application is called **Edge**.
 
 ![new project 1](https://user-images.githubusercontent.com/37126824/48288439-24b6dc80-e43a-11e8-8b42-96e0353579b2.png)
 
 Team members:
 
-1. David (DPigeon): Product Owner
-2. Ribal (ribal-aladeeb): Scrum Master
-3. Maria (ahmedmaria)
-4. Ruslan (Ruslan Sinyavsky)
-5. Anas (AnasBuyumad)
-6. Marwan (marwan011)
+1. David [DPigeon]: Product Owner, Scrum Master: Sprint 5
+2. Ribal [ribal-aladeeb]: Scrum Master: Sprint 1 and 2
+3. Maria [ahmedmaria] Scrum Master: Sprint 6
+4. Ruslan [Ruslan Sinyavsky]
+5. Anas [AnasBuyumad] Scrum Master: Sprint 3
+6. Marwan [marwan011] Scrum Master: Sprint 4
 
 The project for this Software Process SOEN341 is to design a software that allows
 parents to communicate with teachers and vice versa. The main purpose of the
