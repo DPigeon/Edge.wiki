@@ -1,3 +1,8 @@
+Things we may do later:
+
+- Deploy our project
+- Add better security
+
 Lessons Learnt:
 
 ### Communication:
