@@ -12,15 +12,11 @@ Team members:
 5. Anas [AnasBuyumad] Scrum Master: Sprint 3
 6. Marwan [marwan011] Scrum Master: Sprint 4
 
-The project for this Software Process SOEN341 is to design a software that allows
-parents to communicate with teachers and vice versa. The main purpose of the
-software is to help parents to keep informed about their children academic progress,
-schools events, volunteering opportunities and more. Basically, the application has a login
-page to two different dashboards (parents and teachers). The parent dashboard allows
-parents to navigate through their children information such as messages from teachers,
-academic progress. It also allows them to create messages for the child’s teachers. The
-teacher dashboard allows teachers to see a list of all the students and add/modify
-students’ information and communicate with students’ parents.
+The project for this Software Process SOEN341 is to design a web application that allows
+parents to communicate with teachers and vice versa. Slightly, the requirements changed and we had to do a web-application compared to Facebook. The main purpose of the
+software was to help parents to keep informed about their children academic progress,
+schools events, volunteering opportunities and more. Basically, the web-application has a signup and a login page. It allows the user to sign up and then login. We have a good security login with a JWT token implemented. Next, when the user is login, he can post, comment, like and dislike on the dashboard. He can tag friends and they will receive a notification. After, the user can access his profile, and change his banner and profile picture. After, the user can send messages to people and receives a notification when a new message is received. Finally, the user can join, create and see all the groups created.
+
 
 ### [Sprint 2 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-2)
 ### [Sprint 3 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-3)
