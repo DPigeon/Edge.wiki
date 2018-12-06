@@ -24,5 +24,8 @@ schools events, volunteering opportunities and more. Basically, the web-applicat
 ### [Sprint 4 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-4)
 ![BurntdownChart4](https://user-images.githubusercontent.com/37888675/47831613-a1c1c200-dd67-11e8-82b0-17e843b9e0fc.png)
 
-### BurndownChart : Sprint5
+### Burndown Chart : Sprint 5
 ![BurndownChart5](https://user-images.githubusercontent.com/9052955/48560094-109c3080-e8bb-11e8-9577-bd5a39a3ed9a.png)
+
+### Burndown Chart: Sprint 6
+![1](https://user-images.githubusercontent.com/37888675/49561431-3c706c00-f8e5-11e8-8723-545bf6d80dde.png)
