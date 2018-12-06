@@ -27,5 +27,6 @@ schools events, volunteering opportunities and more. Basically, the web-applicat
 ### Burndown Chart : Sprint 5
 ![BurndownChart5](https://user-images.githubusercontent.com/9052955/48560094-109c3080-e8bb-11e8-9577-bd5a39a3ed9a.png)
 
+### [Sprint 6 Overview](https://github.com/DPigeon/SOEN341-Project/wiki/Overview-of-Sprint-6)
 ### Burndown Chart: Sprint 6
 ![1](https://user-images.githubusercontent.com/37888675/49561431-3c706c00-f8e5-11e8-8723-545bf6d80dde.png)
